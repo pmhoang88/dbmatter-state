@@ -3,6 +3,6 @@
   "generator": "admin/sign_state.py",
   "note": "Danh s\u00e1ch m\u00e1y/user \u0110\u01af\u1ee2C ch\u1ea1y app \u2014 ngu\u1ed3n s\u1ef1 th\u1eadt \u0111\u1ec3 sinh state.json. App so license.user v\u1edbi allow; user v\u1eafng m\u1eb7t ho\u1eb7c c\u00f3 t\u00ean trong revoked = kho\u00e1 to\u00e0n app. CHU\u1ed6I K\u00dd ch\u1ec9 mang user:level:until \u2014 c\u00e1c field kh\u00e1c (machine, note) l\u00e0 ghi ch\u00fa trong repo PRIVATE n\u00e0y, app ch\u01b0a \u0111\u1ecdc. File n\u1eb1m repo private; ch\u1ec9 state.json \u0111\u00e3 k\u00fd m\u1edbi \u0111\u01b0\u1ee3c \u0111\u1ea9y sang repo public.",
   "pubkey_hint": "fd4d6fde",
-  "signature": "1j7vxdj1MQaiGvQAH9YnaMYZf4iEcUYR0BaBHPw4WahmgLlJGRSwCl+p72v7JA7TKNgcliP1f7DRMBAxAhcNBA==",
-  "signed": "dbmatter-state/v1|issued_at=2026-12-06T03:43:30Z|fresh_until=2026-12-13T03:43:30Z|max_offline_days=7|allow=dev:3:2027-04-29T00:00:00Z|revoked="
+  "signature": "rFZ8bkuNt9p1ePG8QqnBsUpntA259Xljwu6s7AVUCEqo0LzitXhoj8WK3uQ6p+XLzTld1VSc5mZMdwTT08DwDA==",
+  "signed": "dbmatter-state/v1|issued_at=2026-12-08T03:43:45Z|fresh_until=2026-12-15T03:43:45Z|max_offline_days=7|allow=dev:3:2027-04-29T00:00:00Z|revoked="
 }
